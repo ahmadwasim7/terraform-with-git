@@ -6,5 +6,6 @@ resource "aws_instance" "first" {
 
   tags = {
     "Name" = "First-EC2-Using-Terraform"
+    "Env" = "Staging"
   }
 }
