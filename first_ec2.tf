@@ -9,3 +9,13 @@ resource "aws_instance" "first" {
     "Env" = "Staging"
   }
 }
+
+resource "aws_instance" "second" {
+  ami = "ami-0d176f79571d18a8f"
+  instance_type = "t2.micro"
+
+  tags = {
+    "Name" = "Second-EC2-Using-Terraform"
+    "Env" = "Production"
+  }
+}
