@@ -29,3 +29,7 @@ resource "aws_instance" "third" {
     "Env" = "Developement"
   }
 }
+
+resource "aws_iam_user" "user" {
+  name = "Terraform-User-1"
+}
